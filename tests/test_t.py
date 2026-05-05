@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import unittest
 
-from pitune.test01 import PARAMETER_INDEX, ParameterController, build_param_message, compute_xor8
-from pitune.test01 import describe_parameter_values, format_parameter_value, main, parse_parameter_input
+from pitune.mouse import PARAMETER_INDEX, ParameterController, build_param_message, compute_xor8
+from pitune.mouse import describe_parameter_values, format_parameter_value, main, parse_parameter_input
 
 
 class ParameterProtocolTests(unittest.TestCase):
